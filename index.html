@@ -8,7 +8,18 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>تحليل الشخصية بالذكاء الاصطناعي</title>
+  <title>اختبار الشخصية بالذكاء الاصطناعي | اكتشف ذاتك</title>
+
+  <meta name="description" content="تجربة تفاعلية مدعومة بالذكاء الاصطناعي لاستكشاف بعض السمات الشخصية بطريقة عصرية وسهلة.">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="اختبار الشخصية بالذكاء الاصطناعي">
+  <meta property="og:description" content="ابدأ رحلة قصيرة لاكتشاف مؤشرات شخصيتك بطريقة تفاعلية.">
+  <meta property="og:image" content="./assets/ai-personality-hero.jpg">
 
   <!-- Tailwind CSS CDN -->
 
@@ -50,6 +61,15 @@
 
     }
 
+    .hero-visual {
+      background: #020617;
+      isolation: isolate;
+    }
+
+    .hero-visual img {
+      filter: saturate(1.08) contrast(1.04);
+    }
+
   </style>
 
 </head>
@@ -73,17 +93,24 @@
 
     <div id="step-start" class="space-y-6">
 
+      <!-- Website Hero -->
+      <section class="hero-visual relative -mx-6 -mt-6 mb-6 min-h-[320px] overflow-hidden rounded-t-3xl border-b border-blue-400/20 text-right sm:-mx-8 sm:-mt-8" aria-labelledby="hero-title">
+        <img src="./assets/ai-personality-hero.jpg" alt="تصميم مستقبلي لوجه بشري متصل بشبكة عصبية مضيئة" class="absolute inset-0 h-full w-full object-cover" loading="eager">
+        <div class="absolute inset-0 bg-gradient-to-l from-slate-950/5 via-slate-950/35 to-slate-950/95"></div>
+        <div class="relative z-10 mr-auto flex min-h-[320px] w-3/4 flex-col justify-end p-5 sm:p-7">
+          <p class="mb-2 text-xs font-bold tracking-wide text-cyan-300">اكتشف ما وراء ملامحك</p>
+          <h1 id="hero-title" class="text-3xl font-black leading-tight text-white sm:text-4xl">افهم شخصيتك بذكاء</h1>
+          <p class="mt-3 text-sm leading-relaxed text-slate-200">رحلة قصيرة وتفاعلية تساعدك على استكشاف مؤشرات شخصيتك بطريقة عصرية ومدعومة بالذكاء الاصطناعي.</p>
+        </div>
+      </section>
+
       <div class="relative w-20 h-20 mx-auto">
 
         <div class="absolute inset-0 bg-blue-500/20 rounded-2xl animate-ping"></div>
 
         <div class="relative w-20 h-20 bg-gradient-to-tr from-blue-600 to-indigo-500 rounded-2xl flex items-center justify-center border border-blue-400/30 shadow-lg shadow-blue-500/30">
 
-          <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-
-          </svg>
+          <img src="./assets/ai-personality-icon.png" alt="أيقونة اختبار الشخصية بالذكاء الاصطناعي" class="h-20 w-20 rounded-2xl object-cover">
 
         </div>
 
@@ -92,11 +119,11 @@
 
       <div class="space-y-2">
 
-        <h1 class="text-2xl font-extrabold text-white">دراسة الشخصية عبر الوجه</h1>
+        <h2 class="text-xl font-extrabold text-white">تعرّف إلى نفسك بطريقة أذكى</h2>
 
         <p class="text-slate-400 text-sm leading-relaxed">
 
-          نظامنا يستخدم الذكاء الاصطناعي لكشف ملامح وجهك وتحليل سماتك الشخصية ونسبة الذكاء العاطفي.
+          تجربة تفاعلية تستخدم تقنيات الذكاء الاصطناعي لاستكشاف مؤشرات الوجه وبعض السمات الشخصية بصورة إرشادية ومبسطة.
 
         </p>
 
@@ -113,7 +140,7 @@
 
         </div>
 
-        <p class="text-xs text-slate-300">يتطلب الاختبار الموافقة على صلاحية الكاميرا لالتقاط صورة مباشرة للوجه.</p>
+        <p class="text-xs text-slate-300">يتطلب الاختبار موافقتك على استخدام الكاميرا لالتقاط صورة مباشرة للوجه. النتائج إرشادية وليست تشخيصاً علمياً.</p>
 
       </div>
 
